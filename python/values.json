@@ -1,0 +1,50 @@
+{
+    "document":{
+        "r_name": "Mia Musterkundin",
+        "r_info": "Appartment 2",
+        "r_street": "Bahnhofsstraße 1",
+        "r_town": "33602 Bielefeld",
+        "r_country": "GERMANY",
+        "doc_id": 2,
+        "is_quote": false,
+        "payment_method": {
+            "paypal": true,
+            "bank": true,
+            "revolut": true
+        },
+        "q_fixed_price": true,
+        "q_price_cap": 200,
+        "q_lead_time": "1-2 Wochen",
+        "i_payment": 100,
+        "product_list": [
+            {
+                "product": "Example product",
+                "product_id": "1-2",
+                "variation": "Black",
+                "amount": 0,
+                "price": 10
+            },
+            {
+                "product": "Hose Kürzen",
+                "product_id": "M",
+                "variation": "Maßschneiderei: Kürzen auf 100cm",
+                "amount": 2,
+                "price": 35
+            },
+            {
+                "product": "Hüfttasche",
+                "product_id": "P-123-G",
+                "variation": "Grün",
+                "amount": 1,
+                "price": 14.5
+            },
+            {
+                "product": "Versand",
+                "product_id": "",
+                "variation": "Hermes",
+                "amount": 1,
+                "price": 5.5
+            }
+        ]
+    }
+}

@@ -1,0 +1,76 @@
+\documentclass[12pt,a4paper]{dinbrief}%
+\usepackage[T1]{fontenc}%
+\usepackage[utf8]{inputenc}%
+\usepackage{lmodern}%
+\usepackage{textcomp}%
+\usepackage{lastpage}%
+\usepackage[ngerman]{babel}%
+\usepackage{graphicx}%
+\usepackage{wrapfig}%
+\usepackage{xltabular}%
+\usepackage{hyperref}%
+\usepackage{tabularx}%
+\usepackage{longtable}%
+\usepackage{ltablex}%
+%
+\hypersetup{pdftitle={Rechnung}, pdfauthor={ACME GmbH}}%
+\renewcommand{\familydefault}{\sfdefault}%
+\graphicspath{{../figures/}}%
+
+\address{
+    \begin{wrapfigure}{r}{4cm}
+        \vspace{-1em}
+        \includegraphics[width=4cm]{acme_logo.png}
+    \end{wrapfigure}%
+Max Geschäftsmann\newline%
+ACME GmbH\newline%
+Industrie str. 123\newline%
+10115 Berlin%
+\vspace{1.5em}%
+\newline%
+E{-}Mail: info@acme.de\newline%
+USt{-}ID{-}Nr.: DE123456789%
+}%
+\subject{\textbf{Rechnung Nr. 2}}%
+\nowindowrules%
+%
+\begin{document}%
+\normalsize%
+\begin{letter}{Mia Musterkundin\newline%
+Appartment 2\newline%
+Bahnhofsstraße 1\newline%
+33602 Bielefeld\newline%
+GERMANY}%
+\opening{Sehr geehrter Kunde,}%
+vielen Dank für Ihre Bestellung.\newline
+Hiermit bestätige ich Ihnen den Verkauf nachfolgend aufgeführter Produkte / Dienstleistungen:
+%
+\begin{xltabular}{\linewidth}{@{}lllXlrr@{}}%
+\textbf{Pos.}&\textbf{Produkt}&\textbf{P.Nr.}&\textbf{Variation}&\textbf{Menge}&\textbf{\begin{tabular}[c]{@{}l@{}}Einzelpreis\\ in €\end{tabular}}&\textbf{\begin{tabular}[c]{@{}l@{}}Gesamt\\ in €\end{tabular}}\\%
+\hline%
+\endhead%
+2&Hose Kürzen&M{-}2&Maßschneiderei: Kürzen auf 100cm&2&35.00&70.00\\%
+\hline%
+3&Hüfttasche&P{-}123{-}G{-}2&Grün&1&14.50&14.50\\%
+\hline%
+4&Versand&&Hermes&1&5.50&5.50\\%
+\hline%
+\hline%
+\multicolumn{5}{l}{}&\textbf{Summe}&\textbf{90.00}\\%
+\end{xltabular}%
+\hfill%
+\begin{tabular}{rl}%
+\textbf{Rechnungsbetrag}&\textbf{90.00 €}\\%
+Zahlung&100.00 €\\%
+Rückzahlung&10.00 €\\%
+\hline%
+\textbf{Offener Betrag}&\textbf{0.00 €}\\%
+\end{tabular}%
+
+Eine Rückzahlung von 10.00 € steht noch offen. Diese erfolgt zeitnah auf Ihr Zahlungskonto.%
+\closing{Mit freundlichen Grüßen\newline%
+Max Geschäftsmann}%
+\ps{Als Kleinunternehmer im Sinne von § 19 Abs. 1 UStG wird keine Umsatzsteuer berechnet.\newline%
+Das Rechnungsdatum entspricht dem Lieferdatum.}%
+\end{letter}%
+\end{document}

@@ -1,0 +1,43 @@
+{
+    "document":{
+        "r_name": "",
+        "r_info": "",
+        "r_street": "",
+        "r_town": "",
+        "r_country": "",
+        "doc_id": 0,
+        "is_quote": true,
+        "payment_method": {
+            "paypal": true,
+            "bank": true,
+            "revolut": true
+        },
+        "q_fixed_price": true,
+        "q_price_cap": 0,
+        "q_lead_time": "1-2 Wochen",
+        "i_payment": 0,
+        "product_list": [
+            {
+                "product": "Example product",
+                "product_id": "1-2",
+                "variation": "Black",
+                "amount": 0,
+                "price": 10
+            },
+            {
+                "product": "",
+                "product_id": "",
+                "variation": "",
+                "amount": 1,
+                "price": 0
+            },
+            {
+                "product": "Versand",
+                "product_id": "",
+                "variation": "Hermes",
+                "amount": 1,
+                "price": 5.5
+            }
+        ]
+    }
+}

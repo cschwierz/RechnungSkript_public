@@ -1,0 +1,110 @@
+\documentclass[12pt,a4paper]{dinbrief}%
+\usepackage[T1]{fontenc}%
+\usepackage[utf8]{inputenc}%
+\usepackage{lmodern}%
+\usepackage{textcomp}%
+\usepackage{lastpage}%
+\usepackage[ngerman]{babel}%
+\usepackage{graphicx}%
+\usepackage{wrapfig}%
+\usepackage{xltabular}%
+\usepackage{hyperref}%
+\usepackage{tabularx}%
+\usepackage{longtable}%
+\usepackage{ltablex}%
+\usepackage{ragged2e}%
+%
+\hypersetup{pdftitle={Angebot}, pdfauthor={ACME GmbH}}%
+\renewcommand{\familydefault}{\sfdefault}%
+\graphicspath{{../figures/}}%
+
+\address{
+    \begin{wrapfigure}{r}{4cm}
+        \vspace{-1em}
+        \includegraphics[width=4cm]{acme_logo.png}
+    \end{wrapfigure}%
+Max Geschäftsmann\newline%
+ACME GmbH\newline%
+Industrie str. 123\newline%
+10115 Berlin%
+\vspace{1.5em}%
+\newline%
+E{-}Mail: info@acme.de\newline%
+USt{-}ID{-}Nr.: DE123456789%
+}%
+\subject{\textbf{Angebot Nr. 0}}%
+\nowindowrules%
+%
+\begin{document}%
+\normalsize%
+\begin{letter}{Mia Musterkundin\newline%
+Appartment 2\newline%
+Bahnhofsstraße 1\newline%
+33602 Bielefeld\newline%
+GERMANY}%
+\opening{Sehr geehrter Kunde,}%
+vielen Dank für Ihre Anfrage.\newline
+Gerne präsentiere ich Ihnen folgendes Angebot für die gewünschten Produkte / Dienstleistungen:
+%
+\begin{xltabular}{\linewidth}{@{}lllXlrr@{}}%
+\textbf{Pos.}&\textbf{Produkt}&\textbf{P.Nr.}&\textbf{Variation}&\textbf{Menge}&\textbf{\begin{tabular}[c]{@{}l@{}}Einzelpreis\\ in €\end{tabular}}&\textbf{\begin{tabular}[c]{@{}l@{}}Gesamt\\ in €\end{tabular}}\\%
+\hline%
+\endhead%
+2&Hose Kürzen&M{-}0&Maßschneiderei: Kürzen auf 100cm&2&40.00&80.00\\%
+\hline%
+3&Hüfttasche&P{-}123{-}G{-}0&Grün&1&14.50&14.50\\%
+\hline%
+4&Versand&&Hermes&1&5.50&5.50\\%
+\hline%
+\hline%
+\multicolumn{5}{l}{}&\textbf{Summe}&\textbf{100.00}\\%
+\end{xltabular}%
+\hfill%
+\begin{tabular}{rl}%
+\textbf{Kostenvoranschlag / Anzahlung}&\textbf{100.00 €}\\%
+Kostendach&200.00 €\\%
+Bearbeitungszeit&1{-}2 Wochen\\%
+\end{tabular}%
+
+Der Kostenvoranschlag von 100.00 € versteht sich als eine \textbf{Prognose}. Der finale Rechnungsbetrag kann höher oder niedriger ausfallen. Eine eventuelle Differenz zwischen dem Rechnungsbetrag und der geleisteten Anzahlung wird mit der Rechnung ausgeglichen bzw erstattet. Sobald die Fertigungskosten das \textbf{Kostendach von 200.00 € erreichen}, wird die Fertigung eingestellt und der bis dahin erreichte Arbeitsstand übergeben.%
+
+Dieses Angebot ist unverbindlich und 14 Tage gültig. Mit dem Zahlungseingang der Anzahlung in Höhe des Kostenvoranschlags kommt eine \textbf{verbindliche Bestellung} zustande.
+
+Bitte überweisen Sie hierfür die Anzahlung von 100.00 € auf eines der folgenden Konten und geben Sie dabei die \textbf{Angebot Nr. 0} als Verwendungszweck an:%
+\vspace{1.5em}%
+\newline%
+\noindent%
+\begin{minipage}{\textwidth}%
+\textbf{Paypal}%
+\newline%
+@ACME\newline%
+https://www.paypal.me/acme%
+\end{minipage}%
+\vspace{1.5em}%
+\newline%
+\noindent%
+\begin{minipage}{\textwidth}%
+\textbf{Zentralbank}%
+\newline%
+Kontoinhaber: Max Geschäftsmann\newline%
+IBAN: DE01 1111 2222 3333 4444 55\newline%
+BIC: ABCHEFG1HIJ%
+\end{minipage}%
+\vspace{1.5em}%
+\newline%
+\noindent%
+\begin{minipage}{\textwidth}%
+\textbf{Revolut}%
+\newline%
+@ACME\newline%
+https://www.revolut.me/acme%
+\end{minipage}%
+\vspace{1.5em}%
+\newline%
+
+Ein Widerrufsrecht besteht nicht, da die von mir angebotenen Produkte ausschließlich nach Kundenspezifikation angefertigt und eindeutig auf die persönlichen Bedürfnisse zugeschnitten sind.%
+\closing{Mit freundlichen Grüßen\newline%
+Max Geschäftsmann}%
+\ps{Als Kleinunternehmer im Sinne von § 19 Abs. 1 UStG wird keine Umsatzsteuer berechnet.}%
+\end{letter}%
+\end{document}
