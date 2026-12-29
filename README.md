@@ -13,9 +13,9 @@ Installation on Windows:
 > install dependencies:
 
 > ```
-bash
-cd python
-uv sync
+> bash
+> cd python
+> uv sync
 > ```
 
 - Install Perl for PyLaTeX https://www.perl.org/get.html
